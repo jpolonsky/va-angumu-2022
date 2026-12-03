@@ -1,5 +1,7 @@
 # va-angumu-2022
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24777856.svg)](https://doi.org/10.5281/zenodo.24777856)
+
 Analysis code for a validation study nested in a retrospective mortality survey in Angumu health zone, Ituri province, Democratic Republic of the Congo (Epicentre and Médecins Sans Frontières Operational Centre Geneva). Households that reported a death at the baseline survey (March–April 2022) were revisited in October–December 2022 to validate each death and conduct a verbal autopsy (VA). The respondent-reported cause of death is compared with clinician-coded VA, and InterVA-5 and InSilicoVA (run through [`openVA`](https://cran.r-project.org/package=openVA)) are compared with clinician coding.
 
 The scripts reproduce the tables, figures, supplementary tables and in-text results of the manuscript, in the order they appear:
@@ -54,7 +56,9 @@ If you use this code, please cite the manuscript and the code itself:
 
 Polonsky J, Grout L, Mbengue MAS, Jakisa Uluba H, Incerti A, Ciglenecki I, Gignoux E. Respondent-reported cause of death compared with verbal autopsy in a mortality survey, Ituri, Democratic Republic of the Congo: a validation study. Submitted to BMJ Global Health (citation details will be updated on publication).
 
-Jonathan Polonsky. (2026). jpolonsky/va-angumu-2022 [Computer software]. Zenodo (DOI to be added).
+Jonathan Polonsky. (2026). jpolonsky/va-angumu-2022: v1.0.0 [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24777857
+
+The DOI 10.5281/zenodo.24777856 always resolves to the latest archived version.
 
 ## Contact
 
