@@ -54,7 +54,7 @@ Data used in this study are subject to restrictions arising from participant inf
 
 If you use this code, please cite the manuscript and the code itself:
 
-Polonsky J, Grout L, Mbengue MAS, Jakisa Uluba H, Incerti A, Ciglenecki I, Gignoux E. Respondent-reported cause of death compared with verbal autopsy in a mortality survey, Ituri, Democratic Republic of the Congo: a validation study. Submitted to BMJ Global Health (citation details will be updated on publication).
+Polonsky J, Grout L, Mbengue MAS, Jakisa Uluba H, Incerti A, Ciglenecki I, Gignoux E. Respondent-reported cause of death compared with verbal autopsy in a conflict-affected setting, Ituri, Democratic Republic of the Congo: a validation study. Submitted to BMJ Global Health (citation details will be updated on publication).
 
 Jonathan Polonsky. (2026). jpolonsky/va-angumu-2022: v1.0.0 [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24777857
 
